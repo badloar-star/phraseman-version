@@ -1,0 +1,10 @@
+name: Issue runner probe
+on:
+  issues:
+    types: [opened]
+jobs:
+  probe:
+    if: github.event.issue.title == 'RUNNER_PROBE_2026_08_06'
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo runner-ok
